@@ -1,0 +1,50 @@
+{
+  "windowDays": 3,
+  "football": {
+    "titleMatch": "highlights|résumé|resume|ملخص|أهداف|اهداف",
+    "channels": [
+      { "name": "beIN SPORTS" },
+      { "name": "Shahid MBC" },
+      { "name": "STARZPLAY Arabia" },
+      { "name": "CANAL+ Sport" },
+      { "name": "CANAL+" },
+      { "name": "DAZN France" },
+      { "name": "Premier League", "handle": "premierleague" },
+      { "name": "LALIGA", "handle": "LaLiga" },
+      { "name": "Serie A", "handle": "seriea" },
+      { "name": "Bundesliga", "handle": "bundesliga" },
+      { "name": "Ligue 1", "handle": "ligue1" },
+      { "name": "UEFA Champions League", "handle": "ChampionsLeague" }
+    ],
+    "clubs": [
+      "manchester city", "man city", "manchester united", "man united", "man utd", "liverpool", "arsenal", "chelsea", "tottenham", "spurs",
+      "real madrid", "barcelona", "barça", "barca", "atletico madrid", "atlético madrid", "atletico de madrid",
+      "juventus", "juve", "inter", "inter milan", "ac milan", "milan", "napoli", "naples", "roma", "as roma", "lazio",
+      "bayern", "bayern munich", "borussia dortmund", "dortmund", "leverkusen", "bayer leverkusen",
+      "psg", "paris saint-germain", "paris sg", "marseille", "olympique de marseille",
+      "مانشستر سيتي", "مان سيتي", "مانشستر يونايتد", "مان يونايتد", "ليفربول", "آرسنال", "أرسنال", "ارسنال", "تشيلسي", "توتنهام",
+      "ريال مدريد", "برشلونة", "أتلتيكو مدريد", "اتلتيكو مدريد", "أتلتيكو", "اتلتيكو",
+      "يوفنتوس", "يوفي", "إنتر", "انتر", "إنتر ميلان", "انتر ميلان", "ميلان", "نابولي", "روما", "لاتسيو",
+      "بايرن ميونخ", "بايرن", "دورتموند", "ليفركوزن",
+      "باريس سان جيرمان", "سان جيرمان", "مارسيليا"
+    ]
+  },
+  "international": {
+    "titleMatch": "highlights|résumé|resume",
+    "channels": [
+      { "name": "FIFA", "handle": "FIFA" },
+      { "name": "UEFA", "handle": "UEFA" },
+      { "name": "CAF", "handle": "CAF_Online" },
+      { "name": "UEFA Europa League", "handle": "EuropaLeague", "any": true },
+      { "name": "CANAL+ Sport" },
+      { "name": "DAZN France" }
+    ],
+    "keywords": ["world cup", "nations league", "\\beuro\\b", "afcon", "africa cup", "europa league", "qualif", "coupe du monde", "ligue des nations", "éliminatoires", "coupe d'afrique"]
+  },
+  "nba": {
+    "titleMatch": "full game highlights|game recap",
+    "channels": [
+      { "name": "NBA", "handle": "NBA" }
+    ]
+  }
+}
