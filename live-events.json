@@ -1,0 +1,98 @@
+[
+  {
+    "title": "2026 CMA Awards",
+    "date": "2026-11-18T20:00:00-05:00",
+    "platform": "ABC / Disney+",
+    "category": "Awards Show",
+    "description": "Country music's annual awards, live from Bridgestone Arena in Nashville.",
+    "url": "https://www.disneyplus.com"
+  },
+  {
+    "title": "Packers at Rams - Thanksgiving Eve (NFL on Netflix)",
+    "date": "2026-11-25T20:00:00-05:00",
+    "platform": "Netflix",
+    "category": "NFL",
+    "description": "The NFL's first-ever Thanksgiving Eve game, live from SoFi Stadium in Los Angeles.",
+    "url": "https://www.netflix.com"
+  },
+  {
+    "title": "100th Macy's Thanksgiving Day Parade",
+    "date": "2026-11-26T08:30:00-05:00",
+    "platform": "NBC / Peacock",
+    "category": "TV Special",
+    "description": "The 100th edition of the Thanksgiving parade in New York City.",
+    "url": "https://www.peacocktv.com"
+  },
+  {
+    "title": "Bears at Lions - Thanksgiving Day",
+    "date": "2026-11-26T13:00:00-05:00",
+    "platform": "CBS / Paramount+",
+    "category": "NFL",
+    "description": "Thanksgiving Day NFL game.",
+    "url": "https://www.paramountplus.com"
+  },
+  {
+    "title": "Eagles at Cowboys - Thanksgiving Day",
+    "date": "2026-11-26T16:30:00-05:00",
+    "platform": "Fox / Tubi",
+    "category": "NFL",
+    "description": "Thanksgiving Day NFL game.",
+    "url": "https://tubitv.com"
+  },
+  {
+    "title": "Chiefs at Bills - Thanksgiving Night",
+    "date": "2026-11-26T20:20:00-05:00",
+    "platform": "NBC / Peacock",
+    "category": "NFL",
+    "description": "Thanksgiving night NFL game.",
+    "url": "https://www.peacocktv.com"
+  },
+  {
+    "title": "Broncos at Steelers - Black Friday",
+    "date": "2026-11-27T15:00:00-05:00",
+    "platform": "Prime Video",
+    "category": "NFL",
+    "description": "Black Friday NFL game.",
+    "url": "https://www.primevideo.com"
+  },
+  {
+    "title": "Kabayel vs. Hysa (WBC Heavyweight Title)",
+    "date": "2026-11-28",
+    "platform": "DAZN",
+    "category": "Boxing",
+    "description": "Agit Kabayel retained the WBC heavyweight title in Dusseldorf, Germany, stopping the injured Nelson Hysa.",
+    "url": "https://www.dazn.com"
+  },
+  {
+    "title": "Price vs. Kotaskova (Undisputed Welterweight Title)",
+    "date": "2026-11-20T19:00:00-05:00",
+    "platform": "BBC Two Wales / iPlayer (UK)",
+    "category": "Boxing",
+    "description": "Lauren Price beat Michaela Kotaskova in Cardiff to become Wales' first undisputed champion.",
+    "url": "https://www.bbc.co.uk/iplayer"
+  },
+  {
+    "title": "Christmas in Rockefeller Center 2026",
+    "date": "2026-12-02T20:00:00-05:00",
+    "platform": "NBC / Peacock",
+    "category": "TV Special",
+    "description": "The Christmas tree lighting special, hosted by Cynthia Erivo.",
+    "url": "https://www.peacocktv.com"
+  },
+  {
+    "title": "Benavidez vs. Cieslak (PBC Pay-Per-View)",
+    "date": "2026-12-05T20:00:00-05:00",
+    "platform": "DAZN PPV / Prime Video PPV",
+    "category": "Boxing",
+    "description": "David Benavidez defends his WBA, WBC and WBO cruiserweight titles against Michal Cieslak at Desert Diamond Arena in Glendale, Arizona.",
+    "url": "https://www.dazn.com"
+  },
+  {
+    "title": "The Game Awards 2026",
+    "date": "2026-12-10",
+    "platform": "YouTube / Twitch / Disney+",
+    "category": "Awards Show",
+    "description": "Geoff Keighley's annual ceremony, live from Peacock Theater in Los Angeles.",
+    "url": "https://thegameawards.com"
+  }
+]
